@@ -1,0 +1,28 @@
+Fonction Element-Distints(ensemble1,ensemble2 : reel) : retourne typeretour
+Début
+
+    somme <- 0
+
+    pour(chaque elem dans ensemble1 ) faire
+
+        si (elem non dans ensemble2) Alors
+
+            somme <- somme + elem
+
+        finsi
+        
+Finfaire
+    
+pour(chaque elem dans ensemble2 ) faire
+
+        si (elem non dans ensemble1) Alors
+
+            somme <- somme + elem
+
+        finsi
+
+Finfaire
+
+    retourne somme
+Fin
+
